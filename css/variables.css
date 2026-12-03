@@ -1,0 +1,9 @@
+/* Paleta do Pedro: azul-marinho da logo */
+:root {
+  --brand: #1f2f57; --brand-strong: #192748; --brand-deep: #131e38; --gold: #e3e9f5; --accent: #7f9bd1; --wine: #0a1022; --wine-deep: #060a17;
+  --bg-1: #f8f9fc; --bg-2: #eef1f8; --bg-3: #dde3f0; --bg-4: #192748; --bg-5: #16223f; --bg-6: #131e38; --bg-7: #0e1629;
+  --text: #191e29; --text-muted: #4a5262; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d7deec; --line: #e0e5ef;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
